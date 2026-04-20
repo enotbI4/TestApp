@@ -23,3 +23,6 @@ for (int i = 0; i < bam.Length; i++) {
 for (int i = 0; i < bam.Length; i++) { 
     Console.Write(bam[i] + " ");
 }
+
+
+// Для 9 задания
